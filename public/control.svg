@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 490" fill="none">
+<defs>
+<pattern id="grid" width="88" height="48" patternUnits="userSpaceOnUse"><path d="M0 24 44 0 88 24 44 48Z" stroke="#54e8e3" opacity=".16"/></pattern>
+<radialGradient id="fade"><stop stop-color="white"/><stop offset="1"/></radialGradient>
+<mask id="m"><ellipse cx="340" cy="257" rx="340" ry="230" fill="url(#fade)"/></mask>
+<linearGradient id="edge"><stop stop-color="#127790"/><stop offset=".5" stop-color="#42f6de"/><stop offset="1" stop-color="#116786"/></linearGradient>
+<linearGradient id="glass" x2=".7" y2="1"><stop stop-color="#2dd4bf" stop-opacity=".65"/><stop offset="1" stop-color="#0e395c" stop-opacity=".92"/></linearGradient>
+<filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="9"/></filter>
+<g id="tile"><path d="M173 229V246Q173 254 188 262L322 335Q340 345 358 335L492 262Q507 254 507 246V229" fill="#0e405e" stroke="url(#edge)"/><path d="M184 217 322 142Q340 132 358 142L496 217Q518 229 496 241L358 316Q340 326 322 316L184 241Q162 229 184 217Z" fill="url(#glass)" stroke="url(#edge)" stroke-width="2"/></g>
+<g id="node"><circle r="13" fill="#2dd4bf" filter="url(#glow)"/><circle r="10" stroke="#5eead4" opacity=".5"/><circle r="4" fill="#8dfff3"/></g>
+</defs>
+<rect width="680" height="490" fill="url(#grid)" mask="url(#m)"/>
+<g stroke="#54decd" stroke-opacity=".55"><path d="m218 247-73-40V133l-46-25M476 246l87-48v-61M207 310l-95 52M469 310l106 58M340 355v86"/><ellipse cx="340" cy="270" rx="256" ry="140" stroke-dasharray="3 8"/></g>
+<use href="#node" x="99" y="108"/><use href="#node" x="563" y="137"/><use href="#node" x="112" y="362"/><use href="#node" x="575" y="368"/><use href="#node" x="340" y="441"/>
+<use href="#tile" y="60" opacity=".55"/><use href="#tile" y="28" opacity=".85"/><use href="#tile" y="-5"/>
+<ellipse cx="340" cy="222" rx="93" ry="34" fill="#34e9cd" filter="url(#glow)" opacity=".55"/>
+<path id="shield" d="M340 37 Q370 58 416 68V133Q416 198 340 235Q264 198 264 133V68Q310 58 340 37Z" fill="#115e70" stroke="#81fff0" stroke-width="3"/>
+<use href="#shield" filter="url(#glow)" opacity=".65"/>
+<path d="M340 52Q367 71 402 79V133Q402 187 340 220Q278 187 278 133V79Q313 71 340 52Z" fill="url(#glass)" stroke="#69e7dc"/>
+<path d="m308 133 22 22 43-46" stroke="#e0fffc" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
